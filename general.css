@@ -1,0 +1,145 @@
+body{
+    font-family: "DM Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    
+}
+.Card{
+    display: flex;
+    margin-top:50px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    border: none;
+    border-radius: 10px;
+    width:800px;
+    height:650px;
+    background-color: rgb(242, 242, 242);
+
+}
+.First-Horizontal-part,
+.Second-Horizontal-part{
+    display: flex;
+}
+.First-Card,
+.Second-Card,
+.Third-Card,
+.Fourth-Card,
+.Fifth-Card,
+.Sixth-Card,
+.Seventh-Card,
+.Eighth-Card{
+    display: flex;
+    
+}
+.First-Horizontal-part{
+    flex-direction: column;
+    width:180px;
+}
+.First-Card{
+    width: 180px;
+    height: 300px;
+    flex-direction: column;
+    background-color: rgba(255, 203, 107, 0.325);
+    border: none;
+    border-radius: 10px;
+
+}
+.Three-Elements{
+    display: flex;
+    flex-direction: column;
+}
+.Second-Card{
+    flex-direction: column;
+    margin-top: 25px;
+    border: none;
+    border-bottom-left-radius: 10px;
+    width: 180px;
+    height: 325px;
+    border-radius: 10px;
+    background-color: rgb(255, 203, 107);
+}
+.Third-Card{
+    background-color: rgb(118, 80, 220);
+    width:370px;
+    height:200px;
+    display: flex;
+    margin-left:25px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.Fourth-Card{
+    width:160px;
+    height:200px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    background-color: white;
+}
+.Fifth-Card{
+    margin-left: 25px;
+    width: 160px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 203, 107);
+    margin-top: 25px;
+    border:none ;
+    border-radius: 10px;
+}
+.Two-Images{
+    display: flex;
+    flex-direction: row;
+    padding-left: 25px;
+    justify-content: center;
+    align-items: start;
+}
+.Sixth-Card{
+    width:200px;
+    height:425px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(218, 207, 252);
+}
+.First-Element-Second-Column{
+    display: flex;
+    flex-direction: row;
+}
+.Second-Horizontal-part{
+    display: flex;
+    flex-direction: column;
+}
+.Second-Element-Second-Column{
+    display: flex;
+    flex-direction: row;
+    height: 225px;
+    width: 425px;
+    padding-left:25px;
+}
+.Seventh-Card{
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 160px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 25px;
+    margin-top:25px;
+    background-color: white;
+}
+.Eighth-Card{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(118, 80, 220);
+    width: 475px;
+    height:200px;
+    margin-left: 25px;
+    margin-top:25px;
+    border: none;
+    border-radius: 10px;
+}

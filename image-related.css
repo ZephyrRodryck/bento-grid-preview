@@ -1,0 +1,89 @@
+.First-Image-Container,
+.Second-Image-Container,
+.Third-Image-Container,
+.Fourth-Image-Container,
+.Fifth-Image-Container,
+.Sixth-Image-Container,
+.Seventh-Image-Container,
+.Eighth-Image-Container{
+    display: flex;
+}
+.First-Image-Container, .Second-Image-Container{
+    width:180px;
+    height: 150px;
+    display: flex;
+    justify-content:center ;
+}
+.First-Image{
+    width:150px;
+    object-fit: contain;
+    display: flex;
+    margin-top: 16px;
+}
+.Second-Image{
+    width:150px;
+    object-fit: contain;
+    display: flex;
+    margin-top: 8px;
+}
+.Third-Image-Container{
+    display: flex;
+    justify-content: center;
+    width:75px;
+}
+.Third-Image{
+    object-fit: contain;
+    width: 120px;
+    height: 30px;
+}
+.Fourth-Image-Container{
+    display: flex;
+    width:200px;
+    height: 50px;
+}
+.Fourth-Image{
+    object-fit: cover;
+    width: 150px;
+    object-position: left center;
+}
+.Fifth-Image-Container{
+    display: flex;
+    width:160px;
+    height:75px;
+}
+.Fifth-Image{
+    object-fit: cover;
+    width: 160px;
+    object-position: top;
+}
+.Sixth-Image-Container{
+    display: flex;
+    width: 200px;
+    height:300px;
+}
+.Sixth-Image{
+    object-fit: cover;
+    width: 180px;
+    object-position: left;
+    padding-left: 20px;
+}
+.Seventh-Image-Container{
+    display: flex;
+    width: 160px;
+    height: 40px;
+}
+.Seventh-Image{
+    object-fit: contain;
+    width: 160px;
+    padding-left: 12px;
+}
+.Eighth-Image-Container{
+    display: flex;
+    width: 150px;
+    height:160px;
+    padding-top:20px;
+}
+.Eighth-Image{
+    object-fit: contain;
+    margin:30px; 
+}
